@@ -1,16 +1,27 @@
-## Hi there 👋
+## Hi! I'm Melissa McInnis
 
-<!--
-**meli-engineer/meli-engineer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Biomedical Engineer | Applied Research & Product Technology
 
-Here are some ideas to get you started:
+I explore the intersection of human performance, biomedical engineering, computational modeling, and emerging technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Areas of Interest
+- Wearable technology and physiological sensing
+- Biomedical imaging and computer vision
+- Human movement and biomechanics
+- Scientific software and AI-enabled automation
+- Consumer health and product development
+
+## Technical Toolkit
+- Python, MATLAB, TensorFlow
+- SolidWorks, COMSOL, Seg3D
+- Scientific data analysis and visualization
+- AI-assisted prototyping and systems integration
+
+## Featured Projects
+My portfolio explores practical applications of engineering and technology to human-centered problems.
+
+## Connect
+[LinkedIn](https://www.linkedin.com/in/melissadmcinnis/)
+
+
+
